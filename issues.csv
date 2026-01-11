@@ -1,0 +1,4 @@
+title,description,priority,assignee_username
+Critical bug in search,Search returns wrong results,critical,bob
+Add dark mode,Implement dark mode UI,high,alice
+Update docs,Update API documentation,low,charlie
